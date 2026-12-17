@@ -1,1 +1,6 @@
-{"code": 30, "name": "1.29", "url": "https://raw.githubusercontent.com/msmsytytytytt0780m-design/waraqati-releases/main/waraqati.apk", "notes": "أزرار المعاينة في الأعلى، رجوع للتحرير، تحرير المعادلة، تعديل نقاط الشكل، توزيع النص، تصميم الصفحة، إعدادات افتراضية جديدة"}
+{
+ "code": 31,
+ "name": "1.30",
+ "url": "https://raw.githubusercontent.com/msmsytytytytt0780m-design/waraqati-releases/main/waraqati.apk",
+ "notes": "إصلاح التوزيع: يبقى منطوق السؤال (عرف ما يأتي:) سطراً عادياً ويُوزَّع ما تحته فقط"
+}
