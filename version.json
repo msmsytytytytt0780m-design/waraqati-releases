@@ -1,6 +1,6 @@
 {
- "code": 32,
- "name": "1.31",
+ "code": 33,
+ "name": "1.32",
  "url": "https://raw.githubusercontent.com/msmsytytytytt0780m-design/waraqati-releases/main/waraqati.apk",
- "notes": "توزيع النص المحدد داخل نافذة السؤال (حدّد الكلمات ثم اختر الطريقة)، ومنطوق السؤال يبقى خارج التوزيع"
+ "notes": "التوزيع لا يشمل منطوق السؤال: السطر الأول أو الكلمة الأولى بعد رقم السؤال تبقى خارج التوزيع"
 }
