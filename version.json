@@ -1,6 +1,6 @@
 {
- "code": 33,
- "name": "1.32",
+ "code": 34,
+ "name": "1.33",
  "url": "https://raw.githubusercontent.com/msmsytytytytt0780m-design/waraqati-releases/main/waraqati.apk",
- "notes": "التوزيع لا يشمل منطوق السؤال: السطر الأول أو الكلمة الأولى بعد رقم السؤال تبقى خارج التوزيع"
+ "notes": "عدد الصفحات وفاصل بين الصفحات في المعاينة، وتباعد الأسطر والكلمات للتحديد أو للسؤال الحالي فقط"
 }
