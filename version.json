@@ -1,6 +1,6 @@
 {
- "code": 40,
- "name": "1.39",
+ "code": 41,
+ "name": "1.40",
  "url": "https://raw.githubusercontent.com/msmsytytytytt0780m-design/waraqati-releases/main/waraqati.apk",
- "notes": "شكل القسمة المطولة كما في Word (الخارج أسفل المقسوم عليه)، وأرقامها تتبع إعداد الأرقام، وخط معادلات أقرب لـ Word"
+ "notes": "رمز القسمة المطولة فقط (حقلان: المقسوم والمقسوم عليه)، مقابض النص دوائر + مقبض سحب، ولوحة الخيارات لا تغطي الورقة"
 }
